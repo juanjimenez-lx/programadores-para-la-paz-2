@@ -1,0 +1,14 @@
+Es muy importante que las plataformas tecnológicas puedan recibir reportes 
+de los ciudadanos de forma estructurada porque permite organizar la información 
+de manera clara y ordenada. Cuando los datos llegan en un formato como JSON, 
+es más fácil procesarlos, almacenarlos y darles respuesta rápidamente.
+
+En una comunidad, los ciudadanos necesitan canales confiables para reportar 
+problemas como daños en el alumbrado público, vías deterioradas o situaciones 
+de riesgo. Si estos reportes llegan de forma estructurada, las autoridades 
+pueden atenderlos con mayor eficiencia y sin perder información importante.
+
+Además, una plataforma que recibe datos estructurados puede generar estadísticas, 
+identificar zonas con más problemas y tomar mejores decisiones. Esto convierte 
+la tecnología en una herramienta de participación ciudadana y mejora la calidad 
+de vida de las comunidades.
