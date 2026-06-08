@@ -1,0 +1,7 @@
+La seguridad digital es fundamental para proteger las plataformas tecnológicas que usan comunidades o procesos participativos. Cuando una comunidad utiliza una plataforma digital, confía en que su información personal estará protegida y no será expuesta a personas no autorizadas.
+
+Si una plataforma no tiene buenas prácticas de seguridad, los datos de sus usuarios pueden ser robados o mal utilizados, lo que genera desconfianza y puede causar daños reales a las personas.
+
+En procesos participativos como votaciones o consultas comunitarias, la seguridad es aún más importante porque cualquier falla puede afectar la validez del proceso y los resultados.
+
+Proteger una plataforma implica usar contraseñas seguras, conexiones cifradas, control de accesos y mantener el software actualizado. Estas prácticas no son opcionales sino obligatorias para garantizar que la comunidad pueda participar con confianza y seguridad.
