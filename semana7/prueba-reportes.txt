@@ -1,0 +1,15 @@
+Al enviar una petición POST a http://localhost:3000/reportes con el siguiente JSON:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+El servidor respondió con:
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+}
+Esto significa que el servidor recibió correctamente los datos enviados 

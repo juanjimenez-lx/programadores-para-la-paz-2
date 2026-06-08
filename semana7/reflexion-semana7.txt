@@ -1,0 +1,16 @@
+Es importante que las comunidades puedan registrar y consultar reportes en una 
+plataforma tecnológica porque permite que los ciudadanos tengan una forma organizada 
+de comunicar los problemas que afectan su entorno, como daños en la infraestructura 
+o problemas ambientales.
+
+Una plataforma de este tipo facilita que las autoridades o encargados puedan ver 
+todos los reportes en un solo lugar y atenderlos más rápido. Sin tecnología, estos 
+reportes se pierden o tardan mucho en llegar a quien corresponde.
+
+Además, guardar los reportes en un sistema permite llevar un historial de los 
+problemas reportados, saber cuáles han sido atendidos y cuáles siguen pendientes. 
+Esto hace que la gestión comunitaria sea más transparente y eficiente.
+
+Con esta actividad aprendí cómo una API puede ser la base de una herramienta 
+útil para la comunidad, permitiendo registrar y consultar información de forma 
+sencilla usando Node.js y Express.
