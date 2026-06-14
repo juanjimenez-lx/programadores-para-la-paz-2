@@ -1,0 +1,13 @@
+cuando ejecuto  node server.js me sale :  -2/semana9$ node server.js
+Servidor ejecutándose en puerto 3000
+
+
+Qué mensaje aparece en la terminal: ervidor ejecutándose en puerto 3000
+
+
+
+Qué sucede cuando visitas la ruta /estado.
+{"estado":"Servidor funcionando","servicio":"API comunitaria"}
+
+
+cuando entro a http://localhost:3000/ aparece:  Servidor activo y funcionando

@@ -1,0 +1,15 @@
+pregunta 1
+que es un servidor en una app wed?
+respuesta: B
+
+pregunta 2
+que significa que un sevidor escuche un puerto?
+respuesta:B
+
+pregunta 3
+cual de los siguentes elementos es importante para la estabilidad del sevidor?
+respuesta: B
+
+pregunta 4
+que son los logs en un sevidor?
+respuesta: A

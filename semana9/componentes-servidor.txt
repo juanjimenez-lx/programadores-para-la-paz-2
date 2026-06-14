@@ -1,0 +1,5 @@
+ Sistema operativo: Es el programa base que administra el hardware de la computadora (memoria, procesador, archivos) y permite que otros programas, como Node.Sistema operativo: Es el programa base que administra el hardware de la computadora (memoria, procesador, archivos) y permite que otros programas, como Node.js, puedan ejecutarse.
+Node.js: Es el entorno que permite ejecutar código JavaScript fuera del navegador, en este caso para crear y correr el servidor.
+Aplicación server.js: Es el archivo donde está escrito el código del servidor, con las rutas, respuestas y configuración necesarias para que funcione.
+Puerto: Es el número que identifica por dónde el servidor recibe las peticiones, permitiendo que las solicitudes lleguen al programa correcto.
+Logs: Son registros que guardan información sobre lo que sucede en el servidor, útiles para revisar errores o monitorear su funcionamiento.

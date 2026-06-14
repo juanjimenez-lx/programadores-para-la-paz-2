@@ -1,0 +1,26 @@
+Claude respondió: Cuando una comunidad usa una plataforma para organizarse o compartir información, necesita que esa herramienta esté disponible siempre que la gente la requiera.Cuando una comunidad usa una plataforma para organizarse o compartir información,
+ necesita que esa herramienta esté disponible siempre que la gente la requiera. Si el servidor
+donde funciona se cae con frecuencia, las personas pierden el acceso justo en momentos
+importantes, como al reportar algo urgente o participar en una decisión. Esto poco a poco
+genera desconfianza y hace que las personas dejen de usarla. Además, muchas veces estas
+plataformas guardan información personal o sensible de quienes las usan, así que si no son
+seguras, esa información podría quedar expuesta o ser usada de mala manera. La seguridad
+también protege a la comunidad de ataques externos, robos de datos o suplantación de
+ identidades, algo muy delicado cuando se trabaja con temas sociales o comunitarios. Por
+ otro lado, la estabilidad asegura que el trabajo realizado, como reportes, registros o
+ constantemente también frustra a las personas y puede hacer que abandonen el proceso.
+En conclusión, contar con un servidor estable y seguro permite que la comunidad confíe en
+la herramienta, mantenga su información protegida y siga participando sin miedo a perder
+lo construido.
+
+
+
+
+
+
+
+
+
+
+
+
